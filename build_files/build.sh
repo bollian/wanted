@@ -41,6 +41,9 @@ packages+=(cryfs)
 # required by Arduino App Lab
 packages+=(webkit2gtk4.1)
 
+# retro KDE style
+packages+=(plasma-oxygen plasma-oxygen-qt5 oxygen-fonts)
+
 dnf install -y "${packages[@]}"
 
 dnf remove -y toolbox
